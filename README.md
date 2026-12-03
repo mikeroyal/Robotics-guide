@@ -84,6 +84,8 @@
 
 [Carnegie Mellon Robotics Academy](https://www.cmu.edu/roboticsacademy/Training/Certifications.html)
 
+[BotsTest](https://botstest.com/) offers a [tabletop robot-arm guide](https://botstest.com/roadmaps/learn/first-tabletop-arm/) for exploring workspace, calibration, and a repeatable pick-and-place sequence.
+
 [RIA Robotic Integrator Certification Program](https://www.robotics.org/robotics/integrator-certification)
 
 [AWS RoboMaker – Develop, Test, Deploy, and Manage Intelligent Robotics Apps](https://aws.amazon.com/blogs/aws/aws-robomaker-develop-test-deploy-and-manage-intelligent-robotics-apps/)
